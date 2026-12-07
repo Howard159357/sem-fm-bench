@@ -112,9 +112,10 @@ What I made: the code is MIT ([LICENSE](LICENSE)), and the result files, figures
 figure is made from MIIC images and is CC BY-NC 4.0 like MIIC. Details are on the
 [data and licences page](docs/11_data_and_licences.md).
 
-Please cite this work with [CITATION.cff](CITATION.cff) (software DOI: `<ZENODO_DOI>`, assigned on release), and cite the
-datasets you use. Version 1.0.0, author Howard Liu (Independent Researcher, ORCID
-[0009-0000-5346-048X](https://orcid.org/0009-0000-5346-048X)). Changes: [CHANGELOG.md](CHANGELOG.md).
+Please cite this work with [CITATION.cff](CITATION.cff), and cite the datasets you use. Version 1.0.0, author Howard Liu
+(Independent Researcher, ORCID [0009-0000-5346-048X](https://orcid.org/0009-0000-5346-048X)). This version, which holds
+the numbers on this page, is archived at [doi:10.5281/zenodo.24939606](https://doi.org/10.5281/zenodo.24939606); the DOI
+for all versions is [10.5281/zenodo.24939605](https://doi.org/10.5281/zenodo.24939605). Changes: [CHANGELOG.md](CHANGELOG.md).
 
 ---
 

@@ -103,8 +103,8 @@ Meta / Hugging Face yourself.
 I release one trained model with this benchmark: MAE (Carinthia), a ViT-B/16. I pre-trained it with mask ratio 0.75,
 patch 16 and 1,000 epochs. There is one model per repeat (split seed in the code), each pre-trained only on the training images of
 `data/splits/A_seed{s}.json`.
-- Download: the benchmark's Zenodo record, which holds the weights together with the per-run results CSVs:
-  `<MAE_WEIGHTS_URL>` (files `mae_vitb16_carinthia_s{0,1,2}.pth`, sha256 listed there).
+- Download: not available yet. The weights will be published as a separate Zenodo record (files
+  `mae_vitb16_carinthia_s{0,1,2}.pth`, with their sha256), and the link will be added here.
 - Licence: the weights are derived from Carinthia, which is **CC BY 4.0**; reuse requires attribution of the Carinthia
   dataset (Zenodo 10715190) in addition to citing this benchmark.
 - Use: place the files under `$SEMI_AI_WEIGHTS/mae-carinthia/` and select `backbone=mae_carinthia`; the run's split

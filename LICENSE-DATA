@@ -20,7 +20,7 @@ This file covers the results, the figures and the documentation pages, which are
 
    Suggested attribution:
      Liu, H. (2026). SEM-FM-Bench: a reproducible foundation-model few-shot segmentation, open-world discovery and
-     noise-robustness benchmark on public semiconductor SEM defect images (v1.0.0). <ZENODO_DOI>
+     noise-robustness benchmark on public semiconductor SEM defect images (v1.0.0). https://doi.org/10.5281/zenodo.24939606
 
 2. Exception: docs/readme/miic_examples_light.png and docs/readme/miic_examples_dark.png: CC BY-NC 4.0
 

@@ -3,8 +3,13 @@ message: "If you use this benchmark, please cite it as below and also cite the d
 type: software
 title: "SEM-FM-Bench: a reproducible foundation-model few-shot segmentation, open-world discovery and noise-robustness benchmark on public semiconductor SEM defect images"
 version: 1.0.0
-# date-released is added, and the Zenodo software DOI filled in, on release day (GitHub-Zenodo integration);
-# it is left out until then so that no wrong date can reach the Zenodo record.
+date-released: 2026-12-07
+# doi is the Zenodo DOI for all versions (it always resolves to the latest); the DOI of each version is under identifiers.
+doi: 10.5281/zenodo.24939605
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24939606
+    description: "Zenodo archive of version 1.0.0"
 # code: MIT (LICENSE); result CSVs, tables, figures and documentation pages: CC BY 4.0 (LICENSE-DATA), except
 # docs/readme/miic_examples_* (CC BY-NC 4.0, derived from MIIC)
 license: MIT
