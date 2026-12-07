@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="430" viewBox="0 0 990 430" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-labelledby="ttl desc">
+<title id="ttl">SEM-FM-Bench pipeline</title>
+<desc id="desc">Four public datasets feed six backbones crossed with five adaptation methods, evaluated on four tasks; every run writes one CSV row that generates all tables and figures.</desc>
+<rect width="990" height="430" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#818b98"/></marker></defs>
+<text x="20" y="32" font-size="12" font-weight="700" letter-spacing="0.08em" fill="#818b98">PUBLIC DATA</text>
+<rect x="20" y="48" width="250" height="58" rx="9" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="34" y="71" font-size="13.5" font-weight="600" fill="#1f2328">Carinthia-S</text>
+<text x="34" y="89" font-size="11.5" fill="#59636e">4,590 SEM images + expert masks</text>
+<rect x="20" y="120" width="250" height="58" rx="9" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="34" y="143" font-size="13.5" font-weight="600" fill="#1f2328">Carinthia</text>
+<text x="34" y="161" font-size="11.5" fill="#59636e">4,591 images → in-domain MAE</text>
+<rect x="20" y="192" width="250" height="58" rx="9" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="34" y="215" font-size="13.5" font-weight="600" fill="#1f2328">MIIC</text>
+<text x="34" y="233" font-size="11.5" fill="#59636e">25k IC images, anomaly labels</text>
+<rect x="20" y="264" width="250" height="58" rx="9" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="34" y="287" font-size="13.5" font-weight="600" fill="#1f2328">NIST mds2-3838</text>
+<text x="34" y="305" font-size="11.5" fill="#59636e">simulated SNR reference scale</text>
+<text x="340" y="32" font-size="12" font-weight="700" letter-spacing="0.08em" fill="#818b98">6 BACKBONES × ADAPTATION</text>
+<rect x="340" y="48" width="350" height="274" rx="11" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.2"/>
+<rect x="356" y="64" width="144" height="30" rx="15" fill="#ffffff" stroke="#2a78d6" stroke-width="1.6"/>
+<circle cx="372" cy="79" r="5.5" fill="#2a78d6"/>
+<text x="384" y="83.5" font-size="12" fill="#1f2328">ViT (ImageNet)</text>
+<rect x="510" y="64" width="144" height="30" rx="15" fill="#ffffff" stroke="#eb6834" stroke-width="1.6"/>
+<circle cx="526" cy="79" r="5.5" fill="#eb6834"/>
+<text x="538" y="83.5" font-size="12" fill="#1f2328">DINOv2</text>
+<rect x="356" y="104" width="144" height="30" rx="15" fill="#ffffff" stroke="#1baf7a" stroke-width="1.6"/>
+<circle cx="372" cy="119" r="5.5" fill="#1baf7a"/>
+<text x="384" y="123.5" font-size="12" fill="#1f2328">DINOv3</text>
+<rect x="510" y="104" width="144" height="30" rx="15" fill="#ffffff" stroke="#eda100" stroke-width="1.6"/>
+<circle cx="526" cy="119" r="5.5" fill="#eda100"/>
+<text x="538" y="123.5" font-size="12" fill="#1f2328">CLIP</text>
+<rect x="356" y="144" width="144" height="30" rx="15" fill="#ffffff" stroke="#e87ba4" stroke-width="1.6"/>
+<circle cx="372" cy="159" r="5.5" fill="#e87ba4"/>
+<text x="384" y="163.5" font-size="12" fill="#1f2328">SAM2</text>
+<rect x="510" y="144" width="144" height="30" rx="15" fill="#ffffff" stroke="#008300" stroke-width="1.6"/>
+<circle cx="526" cy="159" r="5.5" fill="#008300"/>
+<text x="538" y="163.5" font-size="12" fill="#1f2328">MAE (Carinthia)</text>
+<text x="356" y="206" font-size="12" fill="#59636e">+ ResNet-50 + UPerNet and Sauvola as references</text>
+<line x1="356" y1="220" x2="674" y2="220" stroke="#d1d9e0"/>
+<rect x="356" y="234" width="136" height="30" rx="6" fill="none" stroke="#59636e" stroke-width="1"/>
+<text x="366" y="253.5" font-size="12" fill="#1f2328">frozen linear head</text>
+<rect x="500" y="234" width="142" height="30" rx="6" fill="none" stroke="#59636e" stroke-width="1"/>
+<text x="510" y="253.5" font-size="12" fill="#1f2328">encoder fine-tuning</text>
+<rect x="356" y="274" width="50" height="30" rx="6" fill="none" stroke="#59636e" stroke-width="1"/>
+<text x="366" y="293.5" font-size="12" fill="#1f2328">LoRA</text>
+<rect x="414" y="274" width="122" height="30" rx="6" fill="none" stroke="#59636e" stroke-width="1"/>
+<text x="424" y="293.5" font-size="12" fill="#1f2328">full fine-tuning</text>
+<rect x="544" y="274" width="130" height="30" rx="6" fill="none" stroke="#59636e" stroke-width="1"/>
+<text x="554" y="293.5" font-size="12" fill="#1f2328">no training (MIIC)</text>
+<text x="750" y="32" font-size="12" font-weight="700" letter-spacing="0.08em" fill="#818b98">4 TASKS</text>
+<rect x="750" y="48" width="220" height="58" rx="9" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="764" y="71" font-size="13" font-weight="600" fill="#1f2328">Few-shot segmentation</text>
+<text x="764" y="89" font-size="11.5" fill="#59636e">1 / 4 / 10 / all images per class</text>
+<rect x="750" y="120" width="220" height="58" rx="9" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="764" y="143" font-size="13" font-weight="600" fill="#1f2328">Open-world discovery</text>
+<text x="764" y="161" font-size="11.5" fill="#59636e">leave-one-class-out, NMI</text>
+<rect x="750" y="192" width="220" height="58" rx="9" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="764" y="215" font-size="13" font-weight="600" fill="#1f2328">Noise robustness</text>
+<text x="764" y="233" font-size="11.5" fill="#59636e">Dice vs measured SNR</text>
+<rect x="750" y="264" width="220" height="58" rx="9" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="764" y="287" font-size="13" font-weight="600" fill="#1f2328">Anomaly detection</text>
+<text x="764" y="305" font-size="11.5" fill="#59636e">MIIC, image / pixel AUROC</text>
+<path d="M270,77 C303.0,77 303.0,185 336,185" fill="none" stroke="#818b98" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M690,185 C718.0,185 718.0,77 746,77" fill="none" stroke="#818b98" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M270,149 C303.0,149 303.0,185 336,185" fill="none" stroke="#818b98" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M690,185 C718.0,185 718.0,149 746,149" fill="none" stroke="#818b98" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M270,221 C303.0,221 303.0,185 336,185" fill="none" stroke="#818b98" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M690,185 C718.0,185 718.0,221 746,221" fill="none" stroke="#818b98" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M270,293 C303.0,293 303.0,185 336,185" fill="none" stroke="#818b98" stroke-width="1.3" marker-end="url(#arr)"/>
+<path d="M690,185 C718.0,185 718.0,293 746,293" fill="none" stroke="#818b98" stroke-width="1.3" marker-end="url(#arr)"/>
+<rect x="20" y="350" width="950" height="58" rx="9" fill="none" stroke="#0969da" stroke-width="1.3"/>
+<text x="38" y="374" font-size="13.5" font-weight="600" fill="#1f2328">Every run → one CSV row (seed, backbone, adaptation, shot, metrics) → tables, leaderboard and every figure</text>
+<text x="38" y="394" font-size="11.5" fill="#59636e">3 repeats · mean ± 95% CI · “better” only when the CIs do not overlap · per-class values next to the average</text>
+</svg>

@@ -1,0 +1,44 @@
+SEM-FM-Bench results, figures and documentation pages
+Copyright (c) 2026 Howard Liu
+
+The code of this repository is licensed under the MIT licence (see LICENSE).
+This file covers the results, the figures and the documentation pages, which are not code.
+
+1. Result files, figures and documentation pages: CC BY 4.0
+
+   results/raw_csv/        one row per run (CSV), and the tables made from it:
+   results/tables.md, results/leaderboard.md
+   results/figures/        charts and qualitative figures
+   docs/readme/            README figures, animations and diagrams
+   README.md, docs/*.md    the text of the documentation pages
+
+   are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You may share and
+   adapt them for any purpose, including commercially, provided you give appropriate credit, link to the licence,
+   and indicate if changes were made.
+
+   Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+   Suggested attribution:
+     Liu, H. (2026). SEM-FM-Bench: a reproducible foundation-model few-shot segmentation, open-world discovery and
+     noise-robustness benchmark on public semiconductor SEM defect images (v1.0.0). <ZENODO_DOI>
+
+2. Exception: docs/readme/miic_examples_light.png and docs/readme/miic_examples_dark.png: CC BY-NC 4.0
+
+   These two images show MIIC test images (D. Cheng, DR-NTU (Data), doi:10.21979/N9/WBLTFI, CC BY-NC 4.0) with an
+   expert outline and anomaly maps added here. As a derivative of MIIC they are licensed under the Creative Commons
+   Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0) and may not be used commercially.
+   Cite the dataset and Huang et al., ICIP 2021 (doi:10.1109/ICIP42928.2021.9506454).
+
+   Full legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+3. Figures that contain Carinthia / Carinthia-S images
+
+   Some figures in results/figures/ and docs/readme/ show SEM images and expert masks from Carinthia and Carinthia-S
+   (Kofler et al., Zenodo, doi:10.5281/zenodo.10715190 and doi:10.5281/zenodo.16895427, CC BY 4.0); the model
+   predictions drawn on them are ours. When you reuse these figures, credit Carinthia / Carinthia-S as well as this
+   work. The list of these figures is in docs/11_data_and_licences.md.
+
+4. Not covered by this file
+
+   The datasets themselves (Carinthia, Carinthia-S, MIIC, NIST mds2-3838) are not distributed here and keep their own
+   licences. Third-party model weights keep their own licences (docs/11_data_and_licences.md).

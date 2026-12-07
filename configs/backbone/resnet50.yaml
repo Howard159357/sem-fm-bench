@@ -1,0 +1,3 @@
+# ResNet-50 (timm resnet50.a1_in1k). full_ft uses 4 stages + UPerNet; linear_head uses the stride-32 stage.
+name: resnet50
+pad_multiple: 32

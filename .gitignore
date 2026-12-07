@@ -1,0 +1,30 @@
+# experiment outputs & weights live in ../../runs and ../../weights, never here
+runs/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+# logging / tooling
+wandb/
+outputs/
+multirun/
+.hydra/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# LaTeX build output (report PDF built in WSL with latexmk)
+report/build/
+*.pdf
+# local secrets / notebooks
+.env
+*.ipynb

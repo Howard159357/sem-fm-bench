@@ -1,0 +1,4 @@
+# DINOv3 ViT-B/16 LVD-1689M (backbones/vit.py HFDinoV3Features; transformers, local weights ../../weights/dinov3,
+# DINOv3 License, not redistributed). 476x480 -> 480x480 square pad.
+name: dinov3_vitb16
+pad_multiple: 16

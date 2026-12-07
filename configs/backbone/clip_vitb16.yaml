@@ -1,0 +1,4 @@
+# OpenAI CLIP ViT-B/16 image tower (timm vit_base_patch16_clip_224.openai); CLIP mean/std re-applied inside the
+# wrapper (backbones/vit.py Renormalise). 476x480 -> 480x480 square pad. Frozen + linear head only.
+name: clip_vitb16
+pad_multiple: 16

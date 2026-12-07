@@ -1,0 +1,325 @@
+model,run,image,cls,fp_area_before,fp_area_after,iou_before,iou_after
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,06c0ca868a9a4fce93afdbaa3dadce50,1,,,0.784534398257397,0.7848193208643545
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,4beeb8dfc4df4dceb7eb1d850a87923e,1,,,0.928973112656125,0.9322094338694604
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,635b1718b3f64a89a865dbd2f61e00f0,1,,,0.8861914934938823,0.8856236649621335
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,79f56519acd14e66a8a9a7ebdff3860c,1,,,0.7012936813750951,0.7194042871385843
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,8620228ce4ba44028b3cac12ad40a3a5,1,,,0.8679758895586234,0.8629811286897748
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,8ec28f8dec32414b9a02af4499854fb9,1,,,0.6897724810400867,0.6919971034210353
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,a50d07ada0434445be101016e4fe33c6,1,,,0.8513740083421935,0.8413911479831624
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,a957d7c6b94a4575af8120fb89572f7a,1,,,0.07819944143256119,0.07818659658344283
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,aab1993c0a7e434182f5423965e7839b,1,,,0.7260717456007519,0.7241514462647958
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,e5e1e05097cc47c6a631f640365134d3,1,,,0.7481253605075947,0.7488780674114389
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,feb00cbdf48042be8f7831566f963df8,1,,,0.6565647718314793,0.6536593978988258
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,0017618f77bc4dcfb36823422bd3d04c,3,,,0.9415603678433699,0.940670424206467
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,0050872905864bcda3f2d54b558b7fe2,3,,,0.9513967749261867,0.9520563508293569
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,005f21b91b53404097f1c111e144889d,3,,,0.9671854734111544,0.9675703722921261
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,00937b9dc7304c67acc2e2eba6557230,3,,,0.8469223332259104,0.8433889602053916
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,01c4ab6c450f4dc1a4b282ddf2d7cc77,3,,,0.9179206566347469,0.9179206566347469
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,01f8dcf2ba104e56ae47df6ba50f6cd9,3,,,0.9427869427869427,0.9447377683914114
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,024f3583ec7d4a9b8dd7dcc59fd04b41,3,,,0.9327258107745913,0.9327258107745913
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,024fc42dbf2c4a3ab3c1a41bca780acb,3,,,0.8553054662379421,0.856682769726248
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,02f41b044e1147beac0666a170a0673b,3,,,0.9544498948843728,0.954266690029788
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,03252083999f47ee9fbdaf5f8ec9fe1e,3,,,0.9149571055576278,0.9149571055576278
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,0349e1e221634578ad1fe0e1765c4ee2,3,,,0.9772357723577236,0.9772316588362848
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,035200200a724dd591f029ceb803d7f6,3,,,0.962190812720848,0.9614840989399294
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,038ece40c1c242ac8d7519a8f5b40984,3,,,0.8625361271676301,0.863603473227207
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,0400305a6b014c3a9ddd60db68dfb948,3,,,0.9451121794871795,0.9451121794871795
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,049dfa9045584e5f93528c331e1fbac6,3,,,0.952421052631579,0.9528421052631579
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,04dd6418b2e244cbbbb7df797bae4459,3,,,0.8709356337093563,0.8715139442231076
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,04de82bc978e4beb84155707267248e6,3,,,0.9226495726495727,0.9230769230769231
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,055527320a094347b4cb2818b82c463b,3,,,0.938996836873023,0.938572719060524
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,056d364a9efc44ea961323197dd02c04,3,,,0.9635771394729049,0.9632701421800948
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,05b3ae8884a941cdaf413f9fa9e78362,3,,,0.9534291431690013,0.9532472257595052
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,00d9ab943ec6421ebcc94138e67aa404,4,,,0.9716804702110606,0.9716804702110606
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,0135cd16ac2f41b1a9a932d5d1255313,4,,,0.9720815192532484,0.9723596800433839
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,0284868bdb954147ae3d5e464aa12d2f,4,,,0.9633458646616542,0.9636477593230962
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,0585fe823ff048978f56a00b4383fd1f,4,,,0.9888312330121077,0.9888306810319265
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,0ced545c26d74244818914502372e71e,4,,,0.768796992481203,0.7650375939849624
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,0ec4d7d348804340baf2ec6e59169dc8,4,,,0.9862582561283745,0.986213927922337
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,0f1d78af86ad49fba2944aab56bc9798,4,,,0.9583209817987787,0.9581690433132727
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,15a87fe2eb3c451e885b9cf1b7d849ac,4,,,0.9854162771441545,0.9853887864946443
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,2438380d7ff245b6b0c9a59b06736364,4,,,0.9098567920445427,0.897187202699711
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,27787478f9ed4760b00579252e90600f,4,,,0.989596298818722,0.9896679659982154
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,2b8dedc5e83e4019ba17e99ed8a0ca60,4,,,0.9543439927560406,0.9540807816037173
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,337edf795fff48948161e2d0b33d0f48,4,,,0.9779041429731925,0.9779559118236473
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,33ab2240d739475986f364e3751ae956,4,,,0.972854587892934,0.9715167842116414
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,37aef6ef5d2347a4bdc8e3000768159f,4,,,0.9855302464525766,0.9855315971249883
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,3fc1c00f1d4d45b8870392831bd49e95,4,,,0.9872514376775445,0.9872514376775445
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,43fc47fc44fd40a6a480ad7409f9e174,4,,,0.9788444267039218,0.9787446362638459
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,4536a96222b0458c909895ee7a49ccc6,4,,,0.9783810256769048,0.9782410970405093
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,47619558f8be4c98a9dda6de457c4615,4,,,0.9754406982714359,0.9755262707513264
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,4e7b728bd71d460fa07006d1814f5980,4,,,0.988077819324771,0.9880771732061565
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,53e67a10382945b9a7603bcce37857f9,4,,,0.9808416571147863,0.9807597838545931
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,0037f2474b034ca384a3d3ef1911fe1d,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,1467e53941aa4100a62585e62fa8b4cc,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,1635499b793145a2a6e494824ce0055a,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,1a4dad74c9fd4cbca7bbed11ede36901,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,1b8652f8d95e4a44b742b2a855730016,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,235fe18f458b4a83846f1c2909c51c87,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,239d76cf5529467ca6f254ab9bbd17b0,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,2548285043aa4624a16e398b1fc64cc8,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,2661734b21874fdf9e35a4319a9e7462,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,2ab96952ebb243f791b7fadbb29bf28d,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,2c009edb15844e5f8ba1e2c38fab0c82,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,2e12988c39e2472f9ff1d497a4064afb,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,2ff8d1029d3a4c258aff8f7738d1d39d,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,30b6db2efc9f4da3aac9223f8fa95f52,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,3387d383ebc44b209225c9732fb57c5a,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,40a9d08b70d947b68f79d0d67a1d0238,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,43d8d11eb97b4e619348c4a79a8110b7,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,518889521019455a857729f9f1b9ab7e,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,5468074d963d44828dbcbb9300aaa3cf,6,0,0,,
+"ImageNet ViT-B full FT (full, s0)",imagenet_vitb16_full_ft_full_s0,58d6a8fce74a4778a6ca0e6cf2ddbe6d,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,06c0ca868a9a4fce93afdbaa3dadce50,1,,,0.8043831945640731,0.8053717026378897
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,4beeb8dfc4df4dceb7eb1d850a87923e,1,,,0.9015086047258093,0.8985843239777044
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,635b1718b3f64a89a865dbd2f61e00f0,1,,,0.8997695093842608,0.9031000066098221
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,79f56519acd14e66a8a9a7ebdff3860c,1,,,0.6936792576514633,0.6861864925525403
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,8620228ce4ba44028b3cac12ad40a3a5,1,,,0.7403157035289849,0.7414489955963082
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,8ec28f8dec32414b9a02af4499854fb9,1,,,0.6404916879233002,0.640526339029452
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,a50d07ada0434445be101016e4fe33c6,1,,,0.7941675570360128,0.7961574309439078
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,a957d7c6b94a4575af8120fb89572f7a,1,,,0.08228980322003578,0.0824524312896406
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,aab1993c0a7e434182f5423965e7839b,1,,,0.7376701244262861,0.7403034965777047
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,e5e1e05097cc47c6a631f640365134d3,1,,,0.7054990180324942,0.7020314024660693
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,feb00cbdf48042be8f7831566f963df8,1,,,0.6976723525230988,0.7051734526986313
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,0017618f77bc4dcfb36823422bd3d04c,3,,,0.9523095380923815,0.9523238380809596
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,0050872905864bcda3f2d54b558b7fe2,3,,,0.9443447037701975,0.9444943820224719
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,005f21b91b53404097f1c111e144889d,3,,,0.9646615564505652,0.9642717942055347
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,00937b9dc7304c67acc2e2eba6557230,3,,,0.9096751160299893,0.9087669280114041
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,01c4ab6c450f4dc1a4b282ddf2d7cc77,3,,,0.8684931506849315,0.8712328767123287
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,01f8dcf2ba104e56ae47df6ba50f6cd9,3,,,0.8662868632707775,0.8670248488918737
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,024f3583ec7d4a9b8dd7dcc59fd04b41,3,,,0.9270860077021823,0.9265913757700205
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,024fc42dbf2c4a3ab3c1a41bca780acb,3,,,0.8835274542429284,0.8816666666666667
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,02f41b044e1147beac0666a170a0673b,3,,,0.9581509367886535,0.9577933450087566
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,03252083999f47ee9fbdaf5f8ec9fe1e,3,,,0.927461139896373,0.9270334928229665
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,0349e1e221634578ad1fe0e1765c4ee2,3,,,0.9658580413297394,0.9662052849182096
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,035200200a724dd591f029ceb803d7f6,3,,,0.9469402193137602,0.9469402193137602
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,038ece40c1c242ac8d7519a8f5b40984,3,,,0.5721439169139466,0.5774385703648548
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,0400305a6b014c3a9ddd60db68dfb948,3,,,0.93717277486911,0.9375755134917438
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,049dfa9045584e5f93528c331e1fbac6,3,,,0.9633375474083439,0.9617164493058477
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,04dd6418b2e244cbbbb7df797bae4459,3,,,0.8873383253914228,0.8876021798365122
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,04de82bc978e4beb84155707267248e6,3,,,0.9155405405405406,0.9163144547759933
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,055527320a094347b4cb2818b82c463b,3,,,0.9284075263882515,0.9293253786140432
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,056d364a9efc44ea961323197dd02c04,3,,,0.9475371611774993,0.948905109489051
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,05b3ae8884a941cdaf413f9fa9e78362,3,,,0.9638755094479436,0.9643850862548692
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,00d9ab943ec6421ebcc94138e67aa404,4,,,0.9587254638343641,0.9585910190911535
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,0135cd16ac2f41b1a9a932d5d1255313,4,,,0.9571892036522961,0.9598272791424443
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,0284868bdb954147ae3d5e464aa12d2f,4,,,0.9547312165985539,0.9550314465408805
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,0585fe823ff048978f56a00b4383fd1f,4,,,0.9848095002474023,0.9845605700712589
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,0ced545c26d74244818914502372e71e,4,,,0.8542094455852156,0.8545081967213115
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,0ec4d7d348804340baf2ec6e59169dc8,4,,,0.9800733442318739,0.9798559879842735
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,0f1d78af86ad49fba2944aab56bc9798,4,,,0.9510732416946234,0.9512289242460223
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,15a87fe2eb3c451e885b9cf1b7d849ac,4,,,0.9876778012911521,0.9876516754613881
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,2438380d7ff245b6b0c9a59b06736364,4,,,0.8667106069541286,0.8693214432738637
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,27787478f9ed4760b00579252e90600f,4,,,0.9848147018095618,0.9847915884340969
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,2b8dedc5e83e4019ba17e99ed8a0ca60,4,,,0.9381111376103028,0.9396728503982069
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,337edf795fff48948161e2d0b33d0f48,4,,,0.9741652983032293,0.9738973404837474
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,33ab2240d739475986f364e3751ae956,4,,,0.9797071353315723,0.9776179665716941
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,37aef6ef5d2347a4bdc8e3000768159f,4,,,0.9834872656031346,0.9834841840067183
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,3fc1c00f1d4d45b8870392831bd49e95,4,,,0.9814314418346844,0.9815674589425543
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,43fc47fc44fd40a6a480ad7409f9e174,4,,,0.9691204303217452,0.968921207291563
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,4536a96222b0458c909895ee7a49ccc6,4,,,0.9764957264957265,0.9765657839428331
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,47619558f8be4c98a9dda6de457c4615,4,,,0.9791969865593699,0.9791969865593699
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,4e7b728bd71d460fa07006d1814f5980,4,,,0.9874898456539399,0.987491877842755
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,53e67a10382945b9a7603bcce37857f9,4,,,0.964397046759639,0.96447908121411
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,0037f2474b034ca384a3d3ef1911fe1d,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,1467e53941aa4100a62585e62fa8b4cc,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,1635499b793145a2a6e494824ce0055a,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,1a4dad74c9fd4cbca7bbed11ede36901,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,1b8652f8d95e4a44b742b2a855730016,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,235fe18f458b4a83846f1c2909c51c87,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,239d76cf5529467ca6f254ab9bbd17b0,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,2548285043aa4624a16e398b1fc64cc8,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,2661734b21874fdf9e35a4319a9e7462,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,2ab96952ebb243f791b7fadbb29bf28d,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,2c009edb15844e5f8ba1e2c38fab0c82,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,2e12988c39e2472f9ff1d497a4064afb,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,2ff8d1029d3a4c258aff8f7738d1d39d,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,30b6db2efc9f4da3aac9223f8fa95f52,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,3387d383ebc44b209225c9732fb57c5a,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,40a9d08b70d947b68f79d0d67a1d0238,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,43d8d11eb97b4e619348c4a79a8110b7,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,518889521019455a857729f9f1b9ab7e,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,5468074d963d44828dbcbb9300aaa3cf,6,0,0,,
+"MAE ViT-B full FT (full, s0)",mae_carinthia_full_ft_full_s0,58d6a8fce74a4778a6ca0e6cf2ddbe6d,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,06c0ca868a9a4fce93afdbaa3dadce50,1,,,0.7229923922231615,0.7229832572298326
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,4beeb8dfc4df4dceb7eb1d850a87923e,1,,,0.600934088102603,0.606427419748864
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,635b1718b3f64a89a865dbd2f61e00f0,1,,,0.798300872681038,0.7994211287988423
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,79f56519acd14e66a8a9a7ebdff3860c,1,,,0.7018236990746305,0.6925344987577454
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,8620228ce4ba44028b3cac12ad40a3a5,1,,,0.8743234419212073,0.8725305874526365
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,8ec28f8dec32414b9a02af4499854fb9,1,,,0.6740918871028984,0.6684113378340792
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,a50d07ada0434445be101016e4fe33c6,1,,,0.8119569067911396,0.8108772148999521
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,a957d7c6b94a4575af8120fb89572f7a,1,,,0.07657792402034101,0.07658937920718026
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,aab1993c0a7e434182f5423965e7839b,1,,,0.705487595445058,0.7068336768669732
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,e5e1e05097cc47c6a631f640365134d3,1,,,0.7024014499320345,0.7038308637513553
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,feb00cbdf48042be8f7831566f963df8,1,,,0.6600435729847495,0.6628109236388937
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,0017618f77bc4dcfb36823422bd3d04c,3,,,0.8478497550353837,0.8483528450857609
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,0050872905864bcda3f2d54b558b7fe2,3,,,0.8972484952708513,0.898042589804259
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,005f21b91b53404097f1c111e144889d,3,,,0.940461268488343,0.940461268488343
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,00937b9dc7304c67acc2e2eba6557230,3,,,0.8579052701801201,0.8568575233022636
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,01c4ab6c450f4dc1a4b282ddf2d7cc77,3,,,0.8143507972665148,0.8143507972665148
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,01f8dcf2ba104e56ae47df6ba50f6cd9,3,,,0.8168103448275862,0.8173403270595495
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,024f3583ec7d4a9b8dd7dcc59fd04b41,3,,,0.8572776598254305,0.856873378920066
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,024fc42dbf2c4a3ab3c1a41bca780acb,3,,,0.6197021764032073,0.6211251435132032
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,02f41b044e1147beac0666a170a0673b,3,,,0.9021422450728364,0.9019540623928693
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,03252083999f47ee9fbdaf5f8ec9fe1e,3,,,0.8403028118240807,0.8395239812477461
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,0349e1e221634578ad1fe0e1765c4ee2,3,,,0.9292111608680675,0.9295313576843556
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,035200200a724dd591f029ceb803d7f6,3,,,0.9013067400275103,0.9016506189821183
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,038ece40c1c242ac8d7519a8f5b40984,3,,,0.442578125,0.4421875
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,0400305a6b014c3a9ddd60db68dfb948,3,,,0.9202453987730062,0.919126101954772
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,049dfa9045584e5f93528c331e1fbac6,3,,,0.9336016096579477,0.9336016096579477
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,04dd6418b2e244cbbbb7df797bae4459,3,,,0.8548992830317514,0.8532923916751962
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,04de82bc978e4beb84155707267248e6,3,,,0.8622078968573731,0.8618606524365686
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,055527320a094347b4cb2818b82c463b,3,,,0.8732097725358046,0.8735777496839444
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,056d364a9efc44ea961323197dd02c04,3,,,0.9465781114640485,0.9462893444989893
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,05b3ae8884a941cdaf413f9fa9e78362,3,,,0.9022253373050639,0.9022253373050639
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,00d9ab943ec6421ebcc94138e67aa404,4,,,0.9679989377240739,0.9679989377240739
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,0135cd16ac2f41b1a9a932d5d1255313,4,,,0.9606726472465813,0.9607507098812104
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,0284868bdb954147ae3d5e464aa12d2f,4,,,0.9130952380952381,0.912797619047619
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,0585fe823ff048978f56a00b4383fd1f,4,,,0.9678652664182354,0.9679090029041626
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,0ced545c26d74244818914502372e71e,4,,,0.6342857142857142,0.6342857142857142
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,0ec4d7d348804340baf2ec6e59169dc8,4,,,0.9705715655927105,0.9706959706959707
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,0f1d78af86ad49fba2944aab56bc9798,4,,,0.9344488477909878,0.9345898655393107
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,15a87fe2eb3c451e885b9cf1b7d849ac,4,,,0.9626267880364109,0.9622965312808779
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,2438380d7ff245b6b0c9a59b06736364,4,,,0.6441939840719623,0.6394436092226229
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,27787478f9ed4760b00579252e90600f,4,,,0.9773089631906093,0.977286381071214
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,2b8dedc5e83e4019ba17e99ed8a0ca60,4,,,0.9190917211226552,0.9184258780384598
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,337edf795fff48948161e2d0b33d0f48,4,,,0.9663156763726227,0.9662637657802847
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,33ab2240d739475986f364e3751ae956,4,,,0.9411738114970241,0.9384170842927446
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,37aef6ef5d2347a4bdc8e3000768159f,4,,,0.9675921626892005,0.9676820208023774
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,3fc1c00f1d4d45b8870392831bd49e95,4,,,0.979398548219841,0.9792602834427929
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,43fc47fc44fd40a6a480ad7409f9e174,4,,,0.976232917409388,0.9763319469201822
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,4536a96222b0458c909895ee7a49ccc6,4,,,0.9688701132310675,0.9689036636886211
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,47619558f8be4c98a9dda6de457c4615,4,,,0.9669202495939824,0.9670855774985039
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,4e7b728bd71d460fa07006d1814f5980,4,,,0.9710129482602441,0.9710129482602441
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,53e67a10382945b9a7603bcce37857f9,4,,,0.9705551086082059,0.9706331965564405
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,0037f2474b034ca384a3d3ef1911fe1d,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,1467e53941aa4100a62585e62fa8b4cc,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,1635499b793145a2a6e494824ce0055a,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,1a4dad74c9fd4cbca7bbed11ede36901,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,1b8652f8d95e4a44b742b2a855730016,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,235fe18f458b4a83846f1c2909c51c87,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,239d76cf5529467ca6f254ab9bbd17b0,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,2548285043aa4624a16e398b1fc64cc8,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,2661734b21874fdf9e35a4319a9e7462,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,2ab96952ebb243f791b7fadbb29bf28d,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,2c009edb15844e5f8ba1e2c38fab0c82,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,2e12988c39e2472f9ff1d497a4064afb,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,2ff8d1029d3a4c258aff8f7738d1d39d,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,30b6db2efc9f4da3aac9223f8fa95f52,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,3387d383ebc44b209225c9732fb57c5a,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,40a9d08b70d947b68f79d0d67a1d0238,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,43d8d11eb97b4e619348c4a79a8110b7,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,518889521019455a857729f9f1b9ab7e,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,5468074d963d44828dbcbb9300aaa3cf,6,0,0,,
+"ImageNet ViT-B full FT (10-shot, s0)",imagenet_vitb16_full_ft_10_s0_ss0,58d6a8fce74a4778a6ca0e6cf2ddbe6d,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,06c0ca868a9a4fce93afdbaa3dadce50,1,,,0.7402705707931801,0.741530156366344
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,4beeb8dfc4df4dceb7eb1d850a87923e,1,,,0.5472549357067342,0.5314148032502736
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,635b1718b3f64a89a865dbd2f61e00f0,1,,,0.7533140581528558,0.7536018336607727
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,79f56519acd14e66a8a9a7ebdff3860c,1,,,0.5809020598820737,0.5954289016286248
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,8620228ce4ba44028b3cac12ad40a3a5,1,,,0.7233287440722044,0.7255587979160619
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,8ec28f8dec32414b9a02af4499854fb9,1,,,0.4035018910211514,0.40112123335669236
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,a50d07ada0434445be101016e4fe33c6,1,,,0.5647941374151725,0.559914980371744
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,a957d7c6b94a4575af8120fb89572f7a,1,,,0.15475597609561753,0.1557601393381438
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,aab1993c0a7e434182f5423965e7839b,1,,,0.7174090561862867,0.7175063867892227
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,e5e1e05097cc47c6a631f640365134d3,1,,,0.5903041825095057,0.5944251898827521
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,feb00cbdf48042be8f7831566f963df8,1,,,0.6770656239374363,0.6767270861833106
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,0017618f77bc4dcfb36823422bd3d04c,3,,,0.7918224881575667,0.790547263681592
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,0050872905864bcda3f2d54b558b7fe2,3,,,0.8834185848252344,0.8832303430641381
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,005f21b91b53404097f1c111e144889d,3,,,0.9041310369745875,0.9034897713598075
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,00937b9dc7304c67acc2e2eba6557230,3,,,0.7852573865367042,0.780229746070133
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,01c4ab6c450f4dc1a4b282ddf2d7cc77,3,,,0.8655980271270037,0.8638613861386139
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,01f8dcf2ba104e56ae47df6ba50f6cd9,3,,,0.7921869996797951,0.7907348242811502
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,024f3583ec7d4a9b8dd7dcc59fd04b41,3,,,0.8386478062814673,0.8392429324389076
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,024fc42dbf2c4a3ab3c1a41bca780acb,3,,,0.23805309734513275,0.22618548048678136
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,02f41b044e1147beac0666a170a0673b,3,,,0.693158953722334,0.6871751886001677
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,03252083999f47ee9fbdaf5f8ec9fe1e,3,,,0.8455223880597015,0.8453800298062594
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,0349e1e221634578ad1fe0e1765c4ee2,3,,,0.948809100604337,0.9488272921108742
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,035200200a724dd591f029ceb803d7f6,3,,,0.8673935983116426,0.8688927943760985
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,038ece40c1c242ac8d7519a8f5b40984,3,,,0.4021291208791209,0.40284197911316555
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,0400305a6b014c3a9ddd60db68dfb948,3,,,0.8892857142857142,0.8905196350654502
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,049dfa9045584e5f93528c331e1fbac6,3,,,0.9220183486238532,0.921634014172572
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,04dd6418b2e244cbbbb7df797bae4459,3,,,0.7621032382173774,0.7614473262888248
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,04de82bc978e4beb84155707267248e6,3,,,0.908703071672355,0.907967618236046
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,055527320a094347b4cb2818b82c463b,3,,,0.8797027403622851,0.880631676730144
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,056d364a9efc44ea961323197dd02c04,3,,,0.8548553719008265,0.8531306364339087
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,05b3ae8884a941cdaf413f9fa9e78362,3,,,0.8889079082505991,0.8884898238412862
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,00d9ab943ec6421ebcc94138e67aa404,4,,,0.9611279483462907,0.9609961786796679
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,0135cd16ac2f41b1a9a932d5d1255313,4,,,0.9343986680595455,0.9349033185262607
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,0284868bdb954147ae3d5e464aa12d2f,4,,,0.91971454058876,0.91971454058876
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,0585fe823ff048978f56a00b4383fd1f,4,,,0.962187711006077,0.962187711006077
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,0ced545c26d74244818914502372e71e,4,,,0.768695652173913,0.7700348432055749
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,0ec4d7d348804340baf2ec6e59169dc8,4,,,0.9376657248424256,0.9366549280466067
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,0f1d78af86ad49fba2944aab56bc9798,4,,,0.9298768785615165,0.9309479526466508
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,15a87fe2eb3c451e885b9cf1b7d849ac,4,,,0.9104383969884715,0.9112255837669639
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,2438380d7ff245b6b0c9a59b06736364,4,,,0.618767613980562,0.6142250321051071
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,27787478f9ed4760b00579252e90600f,4,,,0.977734955423477,0.9776462395543175
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,2b8dedc5e83e4019ba17e99ed8a0ca60,4,,,0.7840440165061898,0.7843844128738467
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,337edf795fff48948161e2d0b33d0f48,4,,,0.9681058798003905,0.9682074652777778
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,33ab2240d739475986f364e3751ae956,4,,,0.8189073592310067,0.818809901805139
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,37aef6ef5d2347a4bdc8e3000768159f,4,,,0.9632514662756598,0.9635263929618768
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,3fc1c00f1d4d45b8870392831bd49e95,4,,,0.9648700673724735,0.9648724822987558
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,43fc47fc44fd40a6a480ad7409f9e174,4,,,0.9470417070805044,0.9475880811414151
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,4536a96222b0458c909895ee7a49ccc6,4,,,0.960414379802415,0.9604473259922472
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,47619558f8be4c98a9dda6de457c4615,4,,,0.9441745574310416,0.9443300667050976
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,4e7b728bd71d460fa07006d1814f5980,4,,,0.9651851851851851,0.9654405927494046
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,53e67a10382945b9a7603bcce37857f9,4,,,0.9527658899984149,0.9535972079003728
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,0037f2474b034ca384a3d3ef1911fe1d,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,1467e53941aa4100a62585e62fa8b4cc,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,1635499b793145a2a6e494824ce0055a,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,1a4dad74c9fd4cbca7bbed11ede36901,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,1b8652f8d95e4a44b742b2a855730016,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,235fe18f458b4a83846f1c2909c51c87,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,239d76cf5529467ca6f254ab9bbd17b0,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,2548285043aa4624a16e398b1fc64cc8,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,2661734b21874fdf9e35a4319a9e7462,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,2ab96952ebb243f791b7fadbb29bf28d,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,2c009edb15844e5f8ba1e2c38fab0c82,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,2e12988c39e2472f9ff1d497a4064afb,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,2ff8d1029d3a4c258aff8f7738d1d39d,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,30b6db2efc9f4da3aac9223f8fa95f52,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,3387d383ebc44b209225c9732fb57c5a,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,40a9d08b70d947b68f79d0d67a1d0238,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,43d8d11eb97b4e619348c4a79a8110b7,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,518889521019455a857729f9f1b9ab7e,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,5468074d963d44828dbcbb9300aaa3cf,6,0,0,,
+"MAE ViT-B full FT (10-shot, s0)",mae_carinthia_full_ft_10_s0_ss0,58d6a8fce74a4778a6ca0e6cf2ddbe6d,6,0,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,0db903e71742497485ddd1aa17ba39cb,6,3318,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,0ee653a4f5434716a1de5efd6c2723fc,6,3344,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,1f4c6982086b4e9a9f40f49fd8b467d8,6,3246,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,27178f1195704f789f5a6679413297f9,6,3371,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,27c3e6c9659948ef8b13505aaff8dac2,6,3355,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,2c009edb15844e5f8ba1e2c38fab0c82,6,3365,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,2e12988c39e2472f9ff1d497a4064afb,6,3337,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,2f33d7aaa7684ad9a96e21845c8c7126,6,3311,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,3871caebb64b44ca8cbe86e3e6845a1d,6,3317,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,39bb56b413014a2d9df5f01e6ad577d2,6,3348,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,42bbee913ffe4e1aaeb4f704dfb1e7c7,6,3330,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,43d8d11eb97b4e619348c4a79a8110b7,6,3221,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,456283871c304938ba2319531a074510,6,3244,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,47f2559af3ff4ae695c8d0785425056f,6,3329,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,4a35dba8302d462a8f28176cddcb92d5,6,3248,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,4c4943bf9639447790f204ac01158a68,6,3318,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,4fe4d7d83d8446bab63dddd52be86f2b,6,3304,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,518889521019455a857729f9f1b9ab7e,6,3306,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,5468074d963d44828dbcbb9300aaa3cf,6,3326,0,,
+positive control: ImageNet full FT 1-shot s1,imagenet_vitb16_full_ft_1_s1_ss1,58d6a8fce74a4778a6ca0e6cf2ddbe6d,6,3299,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,0db903e71742497485ddd1aa17ba39cb,6,1234,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,0ee653a4f5434716a1de5efd6c2723fc,6,1257,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,1f4c6982086b4e9a9f40f49fd8b467d8,6,1024,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,27178f1195704f789f5a6679413297f9,6,1192,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,27c3e6c9659948ef8b13505aaff8dac2,6,1261,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,2c009edb15844e5f8ba1e2c38fab0c82,6,1078,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,2e12988c39e2472f9ff1d497a4064afb,6,1056,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,2f33d7aaa7684ad9a96e21845c8c7126,6,1142,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,3871caebb64b44ca8cbe86e3e6845a1d,6,1153,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,39bb56b413014a2d9df5f01e6ad577d2,6,1106,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,42bbee913ffe4e1aaeb4f704dfb1e7c7,6,1113,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,43d8d11eb97b4e619348c4a79a8110b7,6,594,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,456283871c304938ba2319531a074510,6,1155,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,47f2559af3ff4ae695c8d0785425056f,6,1238,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,4a35dba8302d462a8f28176cddcb92d5,6,905,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,4c4943bf9639447790f204ac01158a68,6,937,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,4fe4d7d83d8446bab63dddd52be86f2b,6,935,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,518889521019455a857729f9f1b9ab7e,6,1204,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,5468074d963d44828dbcbb9300aaa3cf,6,1274,0,,
+positive control: SAM2 encoder FT 1-shot s1,sam2_hiera_l_encoder_ft_1_s1_ss1,58d6a8fce74a4778a6ca0e6cf2ddbe6d,6,1090,0,,

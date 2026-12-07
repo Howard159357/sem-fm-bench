@@ -1,0 +1,32 @@
+# Hydra root config — backbone × adapt × shot × seed.
+#   python train.py seed=0 backbone=resnet50 adapt=full_ft shot=full
+#   python train.py backbone=dinov2_vitb14 adapt=lora adapt.rank=16 shot=4 seed=1 shot_seed=1
+#   python train.py -m seed=0,1,2                       (multirun)
+defaults:
+  - backbone: resnet50      # configs/backbone/*.yaml: name, pad_multiple
+  - adapt: full_ft          # configs/adapt/*.yaml: name, lr, weight_decay, epochs (+ adapter-specific keys)
+  - _self_
+seed: 0
+shot: full            # 1 | 4 | 10 | full   (k-shot sets come from data/splits/kshot_A_seed${seed}.json)
+shot_seed: 0          # sampling seed inside the k-shot file
+split: A_seed${seed}.json
+batch_size: 8
+warmup_frac: 0.05     # fraction of total steps with linear warmup
+min_steps: 400        # k-shot: epochs are raised so that every run does at least this many optimizer steps
+max_evals: 20         # validation passes per run (every epoch if fewer epochs than this)
+amp: true             # bf16 autocast
+num_workers: 0        # with cache_in_ram the workers only did augmentation; 0 avoids the ~2.4 GB per-worker commit on Windows (2026-11-01)
+cache_in_ram: true    # decode + crop once into RAM (~1.5 GB train split), see data/carinthia.py
+pretrained: true      # false only for CPU smoke tests (no weight download)
+device: auto          # auto | cuda | cpu (cpu for smoke tests)
+bf1_tol_px: 2.0
+out_csv: results/raw_csv/segmentation.csv            # main table: full -> val_best, k-shot -> last checkpoint
+appendix_csv: results/raw_csv/segmentation_valselect.csv   # k-shot evaluated with val-best selection (leakage check only)
+per_image_dir: results/raw_csv/per_image
+save_checkpoint: true
+timing_only: false    # true: train + time, but write no CSV row / per-image file (used for the cache speed check)
+hydra:
+  run:
+    dir: ${oc.env:SEMI_AI_RUNS,../../runs}/sem-fm-bench/_hydra/${now:%Y%m%d-%H%M%S}   # hydra's own log dir; real run dir = train.run_name_of()
+  job:
+    chdir: false

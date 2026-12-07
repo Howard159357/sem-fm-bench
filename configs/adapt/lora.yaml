@@ -1,0 +1,8 @@
+# LoRA on attention qkv/proj (peft) + linear head (adapt/lora.py). rank 8 main, 16 ablation.
+name: lora
+lr: 1.0e-4
+weight_decay: 1.0e-4
+epochs: 20
+rank: 8
+alpha: null          # null -> 2 * rank
+dropout: 0.0

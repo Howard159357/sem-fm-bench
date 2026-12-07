@@ -1,0 +1,5 @@
+# In-domain MAE ViT-B/16 pre-trained on Carinthia (backbones/mae/pretrain.py);
+# weights ../../weights/mae-carinthia/mae_vitb16_carinthia.pth (timm vit_base_patch16, 480x480 sin-cos grid).
+# 476x480 -> 480x480 square pad like imagenet_vitb16.
+name: mae_carinthia
+pad_multiple: 16

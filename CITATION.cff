@@ -1,0 +1,115 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below and also cite the dataset papers listed under references."
+type: software
+title: "SEM-FM-Bench: a reproducible foundation-model few-shot segmentation, open-world discovery and noise-robustness benchmark on public semiconductor SEM defect images"
+version: 1.0.0
+# date-released is added, and the Zenodo software DOI filled in, on release day (GitHub-Zenodo integration);
+# it is left out until then so that no wrong date can reach the Zenodo record.
+# code: MIT (LICENSE); result CSVs, tables, figures and documentation pages: CC BY 4.0 (LICENSE-DATA), except
+# docs/readme/miic_examples_* (CC BY-NC 4.0, derived from MIIC)
+license: MIT
+authors:
+  - family-names: Liu
+    given-names: Howard
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0000-5346-048X"
+repository-code: "https://github.com/Howard159357/sem-fm-bench"
+url: "https://github.com/Howard159357/sem-fm-bench"
+keywords:
+  - scanning electron microscopy
+  - semiconductor defect inspection
+  - foundation models
+  - few-shot segmentation
+  - benchmark
+references:
+  - type: dataset
+    title: "Carinthia dataset"
+    doi: 10.5281/zenodo.10715190
+    publisher:
+      name: Zenodo
+    date-released: 2024-02-27
+    year: 2024
+    license: CC-BY-4.0
+    authors:
+      - family-names: Kofler
+        given-names: Corinna
+      - family-names: Strauß
+        given-names: Sabrina
+      - family-names: Zernig
+        given-names: Anja
+      - family-names: Lazaro Garcia
+        given-names: Ernesto
+      - family-names: Boxleitner
+        given-names: Michael
+      - family-names: Mayr
+        given-names: Beatrix
+      - family-names: Dicillia-Kovatsch
+        given-names: Isabell
+      - family-names: Dohr
+        given-names: Claudia Anna
+  - type: dataset
+    title: "Carinthia-S dataset"
+    doi: 10.5281/zenodo.16895427
+    publisher:
+      name: Zenodo
+    date-released: 2025-08-20
+    year: 2025
+    license: CC-BY-4.0
+    authors:
+      - family-names: Kofler
+        given-names: Corinna
+      - family-names: Hasić
+        given-names: Vahidin
+  - type: dataset
+    title: "MIIC (Microscopic Images of Integrated Circuits) Dataset for Anomaly Detection and Image Inpainting"
+    doi: 10.21979/N9/WBLTFI
+    publisher:
+      name: "DR-NTU (Data)"
+    version: "1"
+    year: 2021
+    license: CC-BY-NC-4.0
+    notes: "Non-commercial research use only."
+    authors:
+      - family-names: Cheng
+        given-names: Deruo
+  - type: conference-paper
+    title: "Joint Anomaly Detection and Inpainting for Microscopy Images Via Deep Self-Supervised Learning"
+    collection-title: "2021 IEEE International Conference on Image Processing (ICIP)"
+    conference:
+      name: "2021 IEEE International Conference on Image Processing (ICIP)"
+    year: 2021
+    start: 3497
+    end: 3501
+    doi: 10.1109/ICIP42928.2021.9506454
+    authors:
+      - family-names: Huang
+        given-names: Ling
+      - family-names: Cheng
+        given-names: Deruo
+      - family-names: Yang
+        given-names: Xulei
+      - family-names: Lin
+        given-names: Tong
+      - family-names: Shi
+        given-names: Yiqiong
+      - family-names: Yang
+        given-names: Kaiyi
+      - family-names: Gwee
+        given-names: Bah Hwee
+      - family-names: Wen
+        given-names: Bihan
+  - type: dataset
+    title: "Detection Limits for SEM Image Segmentation"
+    doi: 10.18434/mds2-3838
+    publisher:
+      name: "National Institute of Standards and Technology"
+    version: "1.2.2"
+    year: 2025
+    notes: "Public domain (US) / NIST worldwide licence; images simulated with ARTIMAGEN. Used as a reference scale on the SNR axis only."
+    authors:
+      - family-names: Bajcsy
+        given-names: Peter
+      - family-names: Sathe
+        given-names: Pushkar
+      - family-names: Vladar
+        given-names: Andras

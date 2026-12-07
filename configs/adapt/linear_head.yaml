@@ -1,0 +1,5 @@
+# Frozen encoder + 1x1 linear head (adapt/linear_head.py). Only C+1 parameters train -> higher lr, no decay.
+name: linear_head
+lr: 1.0e-3
+weight_decay: 0.0
+epochs: 10

@@ -1,0 +1,6 @@
+# No training: train.py skips the loop, evaluates val (for the record) and test, writes select_rule=none.
+# Only meaningful for backbones with a built-in decoder (SAM2 + prompts).
+name: zero_shot
+lr: 0.0
+weight_decay: 0.0
+epochs: 0

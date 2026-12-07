@@ -1,0 +1,12 @@
+# Encoder-only fine-tuning (SAM2: AdamW 1e-5, decoder frozen) via adapt/encoder_ft.py.
+# lr = encoder lr; head_lr applies to the prompt encoder / mask decoder when their flags unfreeze them (ablations).
+# k-shot: fixed step budget, last checkpoint (same rule and budget as the ViT arms); full: val_best.
+name: encoder_ft
+lr: 1.0e-5
+head_lr: 1.0e-4
+weight_decay: 1.0e-4
+epochs: 20
+last_n_blocks: null          # null = whole image encoder; N = only the last N Hiera blocks (+ neck, pos_embed) -> encoder ablation
+encoder_frozen: false        # true = image encoder frozen (decoder-only ablation; needs train_decoder or train_prompt_encoder)
+train_prompt_encoder: false  # SegSEM also tunes the prompt encoder; ablation flag
+train_decoder: false         # mask decoder trainable (decoder ablation)

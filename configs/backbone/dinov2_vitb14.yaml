@@ -1,0 +1,4 @@
+# DINOv2 ViT-B/14, Meta official torch.hub implementation @ 7764ea0 (timm variant failed the pos-embed check, see
+# scripts/verify_dinov2.py); 476x480 crop -> 490x490 square pad.
+name: dinov2_vitb14
+pad_multiple: 14

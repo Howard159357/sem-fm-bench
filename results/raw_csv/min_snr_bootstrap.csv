@@ -1,0 +1,13 @@
+backbone,adapt,n_seeds,fraction,n_boot,snr9,snr9_lo,snr9_hi,snr9_dropped,snr4,snr4_lo,snr4_hi,snr4_dropped
+clip_vitb16,linear_head,3,0.9,1000,0.928,0.9,0.954,0,inf,nan,nan,1000
+dinov2_vitb14,linear_head,3,0.9,1000,0.796,0.748,0.832,0,8.286,6.392,9.3,293
+dinov2_vitb14,lora,3,0.9,1000,0.894,0.848,0.919,0,inf,nan,nan,1000
+dinov3_vitb16,linear_head,3,0.9,1000,0.704,0.681,0.766,0,4.495,3.629,6.629,1
+dinov3_vitb16,lora,3,0.9,1000,0.823,0.784,0.868,0,10.208,8.052,10.465,401
+imagenet_vitb16,full_ft,3,0.9,1000,0.922,0.897,0.945,0,inf,nan,nan,1000
+imagenet_vitb16,linear_head,3,0.9,1000,0.903,0.881,0.927,0,inf,nan,nan,1000
+imagenet_vitb16,lora,3,0.9,1000,0.882,0.848,0.912,0,inf,11.339,11.62,995
+mae_carinthia,full_ft,3,0.9,1000,0.922,0.897,0.947,0,inf,nan,nan,1000
+resnet50,full_ft,3,0.9,1000,inf,nan,nan,1000,inf,nan,nan,1000
+sam2_hiera_l,encoder_ft,3,0.9,1000,0.896,0.856,0.921,0,inf,nan,nan,1000
+sam2_hiera_l,lora,3,0.9,1000,0.877,0.826,0.907,0,inf,9.31,11.384,958

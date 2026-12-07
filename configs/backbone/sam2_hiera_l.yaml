@@ -1,0 +1,15 @@
+# SAM2.1 Hiera-L (backbones/sam2.py). Input is resized to image_size inside the model; pad_multiple only keeps the
+# collate rule of the loader. Main prompt = none (SAM's empty prompt; zero-shot
+# IoU none 0.44-0.50 vs bright 5 points 0.14-0.16 - Carinthia defects are DARK and point prompts fail on the
+# dominant class 3). prompt=bright|dark|oracle are the prompt ablation (oracle = supplementary upper bound, uses labels).
+# batch_size x grad_accum = 8 = ViT arms' batch.
+name: sam2_hiera_l
+pad_multiple: 16
+image_size: 1024
+cfg: configs/sam2.1/sam2.1_hiera_l.yaml   # inside the sam2 package; checkpoint ../../weights/sam2/sam2.1_hiera_large.pt
+prompt: none
+n_points: 5
+nms_px: 15
+grad_checkpoint: true    # recompute trunk blocks in backward (SAM2-CD: ~5.4 GB peak at batch 2 x accum 4, ~1.0 s/step)
+batch_size: 2
+grad_accum: 4

@@ -1,0 +1,2 @@
+image,cls,reason,action,recorded
+8b782473c99742e394df74b430412232,6,"class 6 = no visible defect, but mask has 50 foreground px (>=128) in 3 components at rows 269-276 / cols 203-218 (0.02% of the image); the other 226 class-6 masks are empty",exclude_from_all_splits,2026-11-01
