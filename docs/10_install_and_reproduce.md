@@ -38,7 +38,9 @@ export SEMI_AI_WEIGHTS=$HOME/sem-data/weights     # third-party and MAE-Carinthi
 export SEMI_AI_RUNS=$HOME/sem-data/runs           # checkpoints, logs, per-image CSVs
 ```
 
-Then install. RoughBench, a companion repository, holds the shared noise and SNR code.
+Then install. RoughBench, a companion repository, holds the shared noise and SNR code. RoughBench is not public yet:
+until it is, skip the two RoughBench lines below. Everything else installs and runs; only the noise-robustness runs and
+the scripts that redraw the noise figures need RoughBench.
 
 ```bash
 conda create -n sem-fm-bench python=3.11 vc14_runtime
@@ -84,7 +86,7 @@ implementation value by value against the NIST mds2-3838 metrics CSV.
 
 Every driver stops cleanly between runs when `$SEMI_AI_RUNS/STOP` exists and skips finished runs on restart.
 To redraw the figures in `results/figures/`, run:
-`python results/plot_shot_curve.py` (IoU against the number of labelled images), `python scripts/make_qual_figs.py` (qualitative comparisons, CPU).
+`python results/plot_shot_curve.py` (Dice and BF1 against the number of labelled images), `python scripts/make_qual_figs.py` (qualitative comparisons, CPU).
 
 ## Adding a model
 

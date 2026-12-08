@@ -2,6 +2,18 @@
 
 All notable changes to SEM-FM-Bench. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+Documentation fixes after the 1.0.0 release. No result, table or figure content changed.
+- `results/figures/shot_curve_v0.png` and `.svg` renamed to `shot_curve.png` and `.svg` (same figure).
+- Data and licences page: the split files and image lists in `data/` are listed as MIT; it now says which figures
+  carry the Carinthia-S credit in the image.
+- README licence section: names the dataset licences and the MIIC paper (Huang et al., ICIP 2021).
+- Installation page: RoughBench is not public yet, and what works without it; the shot-curve figure is described
+  correctly (Dice and BF1). The comment in `requirements.txt` now points to this page.
+- Split C files (`data/splits/C_seed*.json`): one sentence reworded in each of the explanatory texts
+  `snr_definition.geometry_caveat` and `note`; `generated_utc` updated; image lists and noise grids unchanged.
+
 ## [1.0.0] — 2026-12-07
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.24939606

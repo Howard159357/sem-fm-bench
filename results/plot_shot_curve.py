@@ -1,6 +1,6 @@
 """results/plot_shot_curve.py — shot curve (metric vs k-shot) from results/raw_csv/segmentation.csv.
 
-    python results/plot_shot_curve.py                       # -> results/figures/shot_curve_v0.png (+ .svg)
+    python results/plot_shot_curve.py                       # -> results/figures/shot_curve.png (+ .svg)
     python results/plot_shot_curve.py --metric iou_macro --out results/figures/shot_curve_iou.png
 
 One panel per metric (default: Dice macro and BF1@2px macro over the main classes 1/3/4), x = shot (1, 4, 10, full)
@@ -23,7 +23,7 @@ sys.path.insert(0, str(HERE.parent))
 from eval import mean_ci95  # noqa: E402
 
 CSV = HERE / "raw_csv" / "segmentation.csv"
-OUT = HERE / "figures" / "shot_curve_v0.png"
+OUT = HERE / "figures" / "shot_curve.png"
 SHOTS = ("1", "4", "10", "full")
 MAIN_SEEDS = {0, 1, 2}   # main curve: seeds 0-2
 # Fixed assignment (dataviz palette, light surface). New backbones get the next unused slot, appended here by hand.

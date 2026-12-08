@@ -18,7 +18,7 @@ this summary is not legal advice.
 
 | data | commercial use | sharing or showing the images | what you must do | what this repository contains |
 |---|---|---|---|---|
-| Carinthia, Carinthia-S (CC BY 4.0) | allowed | allowed, also in modified form | name the authors and the dataset, link the licence, say if you changed the images | figures with a few example images, outlines and model predictions drawn on them, each with the credit |
+| Carinthia, Carinthia-S (CC BY 4.0) | allowed | allowed, also in modified form | name the authors and the dataset, link the licence, say if you changed the images | figures with a few example images, outlines and model predictions drawn on them; the credit is printed in the image (`docs/readme/`) or given on this page (for `results/figures/`) |
 | MIIC (CC BY-NC 4.0) | **not allowed** | allowed for non-commercial purposes only, also in modified form | name the author and the dataset, link the licence, say if you changed the images; cite the dataset and Huang et al., ICIP 2021 | **one** figure, `docs/readme/miic_examples_*.png` (two test images with an outline and anomaly maps); every other MIIC result is a number or a chart |
 | NIST detection-limit sets (public domain in the US, NIST licence elsewhere) | allowed | allowed | credit NIST with the official citation | no image; signal-to-noise values computed from its images, as a reference scale (`results/raw_csv/nist_snr_reference.csv`) |
 
@@ -29,13 +29,15 @@ model weights.
 | what | licence | files |
 |---|---|---|
 | code | **MIT** ([LICENSE](../LICENSE)) | everything that is not listed below |
+| split files and image lists | **MIT** ([LICENSE](../LICENSE)), like the code | `data/splits/`, `data/index_carinthia_s.csv`, `data/annotation_anomalies.csv`: these list Carinthia-S file names and classes, so credit Carinthia-S as well |
 | result CSVs and tables | **CC BY 4.0** ([LICENSE-DATA](../LICENSE-DATA)) | `results/raw_csv/`, `results/tables.md`, `results/leaderboard.md` |
 | figures, animations, diagrams | **CC BY 4.0** ([LICENSE-DATA](../LICENSE-DATA)) | `results/figures/`, `docs/readme/` (except the next row) |
 | documentation pages | **CC BY 4.0** ([LICENSE-DATA](../LICENSE-DATA)) | the text of `README.md` and `docs/*.md` |
 | MIIC example figure | **CC BY-NC 4.0** (derived from MIIC; non-commercial use only) | `docs/readme/miic_examples_light.png`, `docs/readme/miic_examples_dark.png` |
 
 - **Figures that show Carinthia / Carinthia-S images** (listed below) are CC BY 4.0 like the other figures; when you
-  reuse them, credit Carinthia / Carinthia-S as well (the credit is printed on each figure).
+  reuse them, credit Carinthia / Carinthia-S as well. The README figures in `docs/readme/` have this credit printed in
+  the image; the figures in `results/figures/` do not, so add it when you reuse one of them.
 - **The MIIC figure `miic_examples`** may not be used commercially. Remove it if you reuse the figures commercially.
 - **The released MAE-Carinthia weights** were trained on Carinthia images (CC BY 4.0): credit the Carinthia dataset
   when you use them.

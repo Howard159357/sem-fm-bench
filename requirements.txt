@@ -1,7 +1,7 @@
 # requirements.txt — SEM-FM-Bench · Python 3.11 · versions pinned 2026-10-31
 # Hardware: RTX 4090 (driver 610.88); PyTorch from the CUDA 12.8 wheel index (download.pytorch.org/whl/cu128, highest torch there: 2.11.0).
 #
-# Install order (one conda env per repo; see README, Installation):
+# Install order (one conda env per repo; see docs/10_install_and_reproduce.md):
 #   conda create -n sem-fm-bench python=3.11 vc14_runtime
 #   conda env config vars set -n sem-fm-bench PYTHONNOUSERSITE=1
 #   conda run -n sem-fm-bench python -m pip install -r requirements.txt

@@ -4,7 +4,7 @@
  "dataset": "carinthia-s",
  "index_file": "data/index_carinthia_s.csv",
  "index_sha256": "caa957a74f8c88264d98241c91a5c25a7354fed3ae4b5f350e18f9ddca70c393",
- "generated_utc": "2026-12-07T12:37:39Z",
+ "generated_utc": "2026-12-07T16:51:18Z",
  "generator": "data/make_splits.py",
  "source": {
   "file": "A_seed0.json",
@@ -1033,8 +1033,8 @@
    "snr_version"
   ],
   "reference_line": "SNR4 = 5 (Rose criterion), shared with RoughBench bias maps",
-  "geometry_caveat": "SNR4 depends on pattern geometry (RoughBench: same lambda=50 -> SNR4 8.8 isolated line vs 5.9 dense 40 nm pitch). Cross-dataset comparisons (Dice-vs-SNR figure with NIST overlay) show SNR9 and SNR4 separately, never on a dual axis. RoughBench geometry study (19 geometries, same dose): CV of expected SNR4 = 0.11 / 0.13 / 0.22 at lambda 2 / 10 / 50, SNR9 = 0.20 / 0.23 / 0.31 (SNR9 ~1.5x LESS stable), linescan SNR 0.022 but lines only. Captions of cross-dataset / cross-geometry figures (NIST overlay, Rose SNR4 = 5) must state the +-10-20% geometry error on SNR4 thresholds and that SNR9 is not more stable.",
+  "geometry_caveat": "SNR4 depends on pattern geometry (RoughBench: same lambda=50 -> SNR4 8.8 isolated line vs 5.9 dense 40 nm pitch). Cross-dataset comparisons (Dice-vs-SNR figure with NIST overlay) show SNR9 and SNR4 separately, never on a dual axis. RoughBench geometry study (19 geometries, same dose): CV of expected SNR4 = 0.11 / 0.13 / 0.22 at lambda 2 / 10 / 50, SNR9 = 0.20 / 0.23 / 0.31 (SNR9 ~1.5x LESS stable), linescan SNR 0.022 but lines only. So an SNR4 threshold found on one geometry can be off by about +-10-20% on another, and SNR9 is not more stable.",
   "validation": "RoughBench: all 2835 images of set1-3/5/6 match NIST CSV SNR1-10 (max rel err 8.9e-16); SEM-FM-Bench: tests/test_snr_nist.py"
  },
- "note": "Parameter names in degrade/ follow RoughBench's function signature. degrade/nist_grid.py must read both grids from this file."
+ "note": "Parameter names in degrade/ follow RoughBench's function signature. degrade/nist_grid.py reads the Poisson lambda x contrast grid from this file."
 }

@@ -108,9 +108,11 @@ The full setup and the re-run of every experiment are on the [install page](docs
 ## Licences and citation
 
 What I made: the code is MIT ([LICENSE](LICENSE)), and the result files, figures and documentation pages are CC BY 4.0
-([LICENSE-DATA](LICENSE-DATA)). What others made keeps its authors' licence. The datasets are not included here. One
-figure is made from MIIC images and is CC BY-NC 4.0 like MIIC. Details are on the
-[data and licences page](docs/11_data_and_licences.md).
+([LICENSE-DATA](LICENSE-DATA)). What others made keeps its authors' licence. The datasets are not included here:
+Carinthia and Carinthia-S (Kofler et al.) are CC BY 4.0, and MIIC is CC BY-NC 4.0, for non-commercial research only. One
+figure is made from MIIC images and is CC BY-NC 4.0 like MIIC. If you use MIIC, cite the dataset (Cheng, 2021) and its
+paper, Huang et al., ICIP 2021 ([doi:10.1109/ICIP42928.2021.9506454](https://doi.org/10.1109/ICIP42928.2021.9506454)).
+Details are on the [data and licences page](docs/11_data_and_licences.md).
 
 Please cite this work with [CITATION.cff](CITATION.cff), and cite the datasets you use. Version 1.0.0, author Howard Liu
 (Independent Researcher, ORCID [0009-0000-5346-048X](https://orcid.org/0009-0000-5346-048X)). This version, which holds

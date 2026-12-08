@@ -48,8 +48,7 @@ MIN_CLASS_SIZE = 100
 # (2) NIST mds2-3838 images come with their own 27-level `noise` index x 21 contrast levels; there LARGER = NOISIER
 #     (measured: set1 contrast 100 background std 22.5 at noise 7 -> 125.6 at noise 915; data/DATASET.md).
 # The two axes are NOT interchangeable (opposite direction, no parameter mapping); curves are aligned on MEASURED
-# SNR (shared snr() implementation with RoughBench, aligned to NIST's SNR5 where possible). The earlier note that the NIST
-# noise parameter equals ARTIMAGEN ppu / our lambda was wrong and is withdrawn.
+# SNR (shared snr() implementation with RoughBench, aligned to NIST's SNR5 where possible).
 POISSON_LAMBDA: tuple[int, ...] = (7, 15, 30, 60, 120, 250, 500, 915)   # RoughBench axis, electrons/pixel
 CONTRAST_PERCENT: tuple[int, ...] = (100, 75, 50, 35, 25)
 NIST_NOISE_LEVELS: tuple[int, ...] = (7, 9, 11, 13, 16, 19, 23, 28, 34, 41, 49, 59, 71, 85, 102, 123, 147, 177, 212, 255,
@@ -280,12 +279,12 @@ def build_C(a_split: dict) -> dict:
                                                   "(19 geometries, same dose): CV of "
                                                   "expected SNR4 = 0.11 / 0.13 / 0.22 at lambda 2 / 10 / 50, SNR9 = 0.20 / 0.23 / 0.31 (SNR9 ~1.5x LESS "
                                                   "stable), linescan SNR 0.022 but lines only. "
-                                                  "Captions of cross-dataset / cross-geometry figures (NIST overlay, Rose SNR4 = 5) must state the "
-                                                  "+-10-20% geometry error on SNR4 thresholds and that SNR9 is not more stable.",
+                                                  "So an SNR4 threshold found on one geometry can be off by about +-10-20% on another, "
+                                                  "and SNR9 is not more stable.",
                                "validation": "RoughBench: all 2835 images of set1-3/5/6 match NIST CSV SNR1-10 (max rel err 8.9e-16); "
                                              "SEM-FM-Bench: tests/test_snr_nist.py"},
             "note": "Parameter names in degrade/ follow RoughBench's function "
-                    "signature. degrade/nist_grid.py must read both grids from this file."}
+                    "signature. degrade/nist_grid.py reads the Poisson lambda x contrast grid from this file."}
 
 
 def build_all(rows: list[Row], out_dir: Path, dataset: str, index_file: str, index_sha: str,
