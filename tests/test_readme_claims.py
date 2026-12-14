@@ -260,3 +260,84 @@ def test_half_right():
     assert says("The right half: with very few labels, SAM2, the biggest model, had the highest average score, though "
                 "with one labelled image per class 9 other setups were comparable. The wrong half: with enough labels an "
                 "older, smaller network caught up, and at spotting abnormal images the smaller DINOv2 was level with it.")
+
+
+def test_split_counts_and_how_iou_is_computed():
+    """docs/02 and docs/03: the split-A counts of each repeat, and IoU as eval.py computes and averages it."""
+    import json
+    from collections import Counter
+
+    import numpy as np
+
+    sys.path.insert(0, str(REPO))
+    import eval as ev
+
+    found = set()
+    for s in range(3):                                           # the three repeats of every table
+        d = json.loads((REPO / "data" / "splits" / f"A_seed{s}.json").read_text(encoding="utf-8"))
+        test = Counter(x["cls"] for x in d["test"])
+        found.add((len(d["train"]), len(d["val"]), len(d["test"]), test["1"], test["3"], test["4"]))
+    assert len(found) == 1                                       # the same counts, different images
+    (n_train, n_val, n_test, c1, c3, c4), = found
+    with open(REPO / "data" / "annotation_anomalies.csv", newline="", encoding="utf-8") as f:
+        left_out = [r["cls"] for r in csv.DictReader(f)]
+    assert n_train + n_val + n_test == 4591 - len(left_out) == 4590 and left_out == ["6"]
+    assert says(f"Each repeat has {n_train:,} training, {n_val} validation and {n_test} test images (4,590 in all: one "
+                "defect-free image with a faulty outline is left out).")
+    assert says(f"Those three classes hold {c1 + c3 + c4} of the {n_test} test images: {c1}, {c3} and {c4}.")
+    with open(RAW / "segmentation.csv", newline="", encoding="utf-8") as f:   # the runs were scored on these
+        runs = {(r["n_images"], r["n_cls1"], r["n_cls3"], r["n_cls4"]) for r in csv.DictReader(f)
+                if r["backbone"] in ("mae_carinthia", "imagenet_vitb16")}
+    assert runs == {(str(n_test), str(c1), str(c3), str(c4))}
+
+    expert, model = np.array([[1, 1, 1, 0]], bool), np.array([[0, 1, 1, 1]], bool)   # both 2, either 4
+    assert ev.iou(model, expert) == 0.5 == np.count_nonzero(model & expert) / np.count_nonzero(model | expert)
+    recs = [{"cls": "1", "iou": 0.2}, {"cls": "1", "iou": 0.4}, {"cls": "3", "iou": 0.9}, {"cls": "4", "iou": 0.6},
+            {"cls": "6", "iou": 1.0, "pred_area": 0}]
+    agg = ev.aggregate_by_class(recs, metrics=("iou",), macro_classes=ev.MAIN_MACRO_CLASSES,
+                                clean_classes=ev.CLEAN_CLASSES)
+    assert agg["per_class"]["1"]["iou"] == pytest.approx(0.3)                # per image, then per class,
+    assert agg["macro"]["iou"] == pytest.approx((0.3 + 0.9 + 0.6) / 3)      # then over classes 1, 3 and 4
+    assert ev.MAIN_MACRO_CLASSES == ("1", "3", "4")
+    assert "macro_classes=ev.MAIN_MACRO_CLASSES" in (REPO / "train.py").read_text(encoding="utf-8")
+    assert says("IoU, short for intersection over union, is the area that both the model and the expert marked, divided "
+                "by the area that either of them marked; it is computed for each test image and averaged over the test "
+                "images of each defect class, then over the classes (see macro).")
+    assert says("For each test image it is the area that both the model and the expert marked, divided by the area that "
+                "either of them marked: 1 is a perfect match, 0 means no overlap. I average it over the test images of "
+                "each defect class, then over classes 1, 3 and 4, because classes 2 and 5 have too few images.")
+
+
+def test_both_question_2_models_were_trained_the_same_way():
+    """docs/04: ViT (ImageNet) and MAE (Carinthia) had the same fine-tuning settings at every amount of labels."""
+    import json
+
+    import yaml
+
+    cfg = yaml.safe_load((REPO / "configs" / "config.yaml").read_text(encoding="utf-8"))
+    ft = yaml.safe_load((REPO / "configs" / "adapt" / "full_ft.yaml").read_text(encoding="utf-8"))
+    for b in ("mae_carinthia", "imagenet_vitb16"):              # no backbone overrides a training setting
+        own = yaml.safe_load((REPO / "configs" / "backbone" / f"{b}.yaml").read_text(encoding="utf-8"))
+        assert set(own) == {"name", "pad_multiple"}, own
+    with open(RAW / "segmentation.csv", newline="", encoding="utf-8") as f:
+        rows = [r for r in csv.DictReader(f) if r["adapt"] == "full_ft" and not r.get("variant", "")
+                and r["backbone"] in ("mae_carinthia", "imagenet_vitb16")]
+    run = {}
+    for r in rows:
+        p = dict(kv.split("=", 1) for kv in r["params"].split(";"))
+        run[(r["backbone"], r["shot"], r["seed"])] = (float(p["lr"]), int(p["bs"]), int(p["epochs"]), int(p["steps"]))
+    assert len(run) == 24
+    for (b, shot, seed), v in run.items():
+        assert run[("mae_carinthia", shot, seed)] == run[("imagenet_vitb16", shot, seed)] == v
+    kshot = json.loads((REPO / "data" / "splits" / "kshot_A_seed0.json").read_text(encoding="utf-8"))
+    one = sum(len(v) for v in kshot["shots"]["1"]["0"].values())             # one image for each of the classes
+    assert one == 6
+    lr = {v[0] for v in run.values()}
+    assert lr == {ft["lr"]} == {0.0001}
+    assert {v[1] for (_, s, _), v in run.items() if s != "1"} == {cfg["batch_size"]} == {8}
+    assert {v[1] for (_, s, _), v in run.items() if s == "1"} == {one}
+    assert {(v[2], v[3] >= cfg["min_steps"]) for (_, s, _), v in run.items() if s == "full"} == {(ft["epochs"], True)}
+    assert min(v[3] for (_, s, _), v in run.items() if s != "full") >= cfg["min_steps"] == 400
+    assert says(f"They were also trained the same way: learning rate {ft['lr']:g}, {cfg['batch_size']} images per "
+                f"training step (all {one} at one image per class), {ft['epochs']} passes over the training images with "
+                f"all labels and at least {cfg['min_steps']} steps with fewer.")

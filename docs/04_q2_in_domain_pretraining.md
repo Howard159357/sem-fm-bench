@@ -23,7 +23,9 @@ in, so it needs no labels. I pre-trained it on the SEM training images of this b
 repeat.
 
 Then I fitted the same model twice by full fine-tuning. One copy started from this MAE. The other started from weights
-learned on everyday photos (ImageNet). Both got the same labelled images, at every amount of labels.
+learned on everyday photos (ImageNet). Both got the same labelled images, at every amount of labels. They were also
+trained the same way: learning rate 0.0001, 8 images per training step (all 6 at one image per class), 20 passes over
+the training images with all labels and at least 400 steps with fewer.
 
 The figure shows both after training on four labelled images per class. Both curves are also in the right panel of
 the figure on the [question 1 page](03_q1_labelled_images.md), as the blue and green dotted lines.

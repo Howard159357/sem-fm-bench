@@ -15,10 +15,14 @@ with all of them several other models catch up.
 
 I trained every model setup with 1, 4 or 10 labelled images per defect class, and once with all of them. An expert
 had drawn the outline of every defect in these images. Each run was repeated three times. Every repeat divides the
-images differently into training, validation and test images, and all setups share the same divisions.
+images differently into training, validation and test images, and all setups share the same divisions. Each repeat
+has 3,211 training, 460 validation and 919 test images (4,590 in all: one defect-free image with a faulty outline is
+left out).
 
-The score is [IoU](02_models_and_terms.md#terms). It says how well the model's outline matches the expert's, from 0 to 1. I average it
-over defect classes 1, 3 and 4, because classes 2 and 5 have too few images.
+The score is [IoU](02_models_and_terms.md#terms). For each test image it is the area that both the model and the expert
+marked, divided by the area that either of them marked: 1 is a perfect match, 0 means no overlap. I average it over the
+test images of each defect class, then over classes 1, 3 and 4, because classes 2 and 5 have too few images. Those
+three classes hold 871 of the 919 test images: 11, 802 and 58.
 
 Training SAM2 was the slow part. I have one RTX 4090 (24 GB), and it only fits one or two images at a time. With all
 labels, one SAM2 training run took about 2.4 GPU-hours. A DINOv2 run with LoRA took about 0.3 GPU-hours. The home

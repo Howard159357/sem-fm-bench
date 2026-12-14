@@ -669,12 +669,45 @@ def _cache_dir() -> Path:
     return d
 
 
+SELECT_RULE = {"last.pt": "last", "best.pt": "val_best", None: "none"}   # checkpoint -> select_rule in the CSVs
+
+
+def checkpoint_of(shot: str, adapt: str) -> str | None:
+    """The main table's checkpoint rule (train.py, docs/03): 1, 4 and 10 labelled images per class are scored with
+    last.pt, all labels ("full") with best.pt, the step that did best on the validation images; zero-shot runs have no
+    checkpoint. Decided from the run's config, not from its name: up to 2026-12-12 the test was `"_full_" in run`, which
+    also matches full fine-tuning (`full_ft`), so the 4-label runs of the pre-training figure were drawn from best.pt."""
+    if adapt == "zero_shot":
+        return None
+    return "best.pt" if str(shot) == "full" else "last.pt"
+
+
+def _legacy_checkpoint(run: str) -> str | None:
+    """The checkpoint that the rule before 2026-12-12 loaded for `run` (cache files of that time do not record it)."""
+    from semfm_paths import RUNS
+
+    ck = "best.pt" if "_full_" in run and "zero_shot" not in run else "last.pt"
+    return ck if (RUNS / run / ck).is_file() else None
+
+
 class Predictor:
-    """Loads each run once, predicts on the CPU, caches masks in $RUNS/readme_cache (key: run, checkpoint, image, cell)."""
+    """Loads each run once, predicts on the CPU, caches masks in $RUNS/readme_cache (file: run, image, cell; the
+    checkpoint is stored in the file and checked on every read)."""
 
     def __init__(self):
         self.q, self.qc, self.ne = _qual_modules()
         self.models: dict = {}
+        self.cks: dict = {}
+
+    def checkpoint(self, run: str) -> str | None:
+        from omegaconf import OmegaConf
+
+        from semfm_paths import RUNS
+
+        if run not in self.cks:
+            cfg = OmegaConf.load(RUNS / run / "config.yaml")
+            self.cks[run] = checkpoint_of(str(cfg.shot), str(cfg.adapt.name))
+        return self.cks[run]
 
     def _load(self, run: str):
         import torch
@@ -691,23 +724,30 @@ class Predictor:
         if train.variant_of(cfg):
             raise ValueError(f"{run}: variant {train.variant_of(cfg)!r}, expected the main setting")
         model = train.build_model(cfg)[0]
-        ck = "best.pt" if "_full_" in run and "zero_shot" not in run else "last.pt"
-        if (d / ck).is_file():
+        ck = self.checkpoint(run)
+        if ck is not None:
+            if not (d / ck).is_file():
+                raise FileNotFoundError(d / ck)
             train.load_state(model, d / ck, torch.device("cpu"))
-        elif "zero_shot" not in run:
-            raise FileNotFoundError(d / ck)
         self.models = {run: (model.eval(), int(cfg.backbone.pad_multiple))}   # keep one model in memory
         return self.models[run]
 
     def __call__(self, run: str, image_id: str, img: np.ndarray, cell: str = "clean") -> np.ndarray:
+        ck = self.checkpoint(run)
         f = _cache_dir() / f"{run}__{image_id}__{cell}.npz"
         if f.is_file():
-            z = np.load(f)
-            return np.unpackbits(z["m"])[: z["n"]].reshape(z["shape"]).astype(bool)
+            with np.load(f) as z:
+                made_with = str(z["ck"]) if "ck" in z.files else str(_legacy_checkpoint(run))
+                if made_with == str(ck):
+                    return np.unpackbits(z["m"])[: z["n"]].reshape(z["shape"]).astype(bool)
+            stale = f.parent / "stale" / f.name                # kept, not overwritten: masks from another checkpoint
+            stale.parent.mkdir(exist_ok=True)
+            f.replace(stale)
+            print(f"  cache {f.name} was made with {made_with}, expected {ck}: moved to {stale.parent.name}/", flush=True)
         model, pm = self._load(run)
         m = self.ne.predict_batch(model, pm, [img], "cpu")[0]
-        np.savez_compressed(f, m=np.packbits(m.ravel()), n=m.size, shape=np.array(m.shape))
-        print(f"  predicted {run} {image_id[:8]} {cell}", flush=True)
+        np.savez_compressed(f, m=np.packbits(m.ravel()), n=m.size, shape=np.array(m.shape), ck=np.array(str(ck)))
+        print(f"  predicted {run} {image_id[:8]} {cell} ({ck})", flush=True)
         return m
 
 
